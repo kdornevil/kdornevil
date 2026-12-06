@@ -3,3 +3,4 @@
 ## Projects
 
 - 🖥️ [Host & Found](https://github.com/kdornevil/host-and-found) — Open saved servers by name from the macOS menu bar.
+- 📱 [Galaxy Dev Helper](https://github.com/kdornevil/galaxy-dev-helper) — Keep a Samsung Galaxy screen awake and find its wireless ADB port during development.
