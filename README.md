@@ -1,7 +1,5 @@
 # I like to build things.
 
-Biochemist-turned-builder creating developer tools, native utilities, and AI-assisted software.
-
 ## Projects
 
 - 🖥️ [Host & Found](https://github.com/kdornevil/host-and-found): Open saved SMB shares and VNC connections by name from the macOS menu bar.
